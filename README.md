@@ -83,3 +83,7 @@ Allows users to filter the dashboard by beverage category, size, and nutritional
 ## 📈 Business Value
 
 This dashboard demonstrates how nutritional data can be transformed into actionable insights for product analysis and decision-making. It showcases data modeling, interactive reporting, and business storytelling using Power BI while presenting information in a clear and user-friendly format.
+
+## 📷 Dashboard Preview
+
+![Starbucks Product & Nutrition Dashboard](https://github.com/archanabhoi0629/Starbucks-nutrition-insights/blob/main/STARBUCKS%20NUTRITION%20INSIGHTS%20DASH%20(3).png)
