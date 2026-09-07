@@ -1,0 +1,13 @@
+The Power BI model was structured to separate beverage nutrition data,
+store directory information, and analytical measures.
+
+- **Starbucks Nutrition:** Contains beverage-level nutritional attributes such as
+  beverage category, beverage preparation, calories, sugar, caffeine, fat,
+  carbohydrates, and protein.
+- **Store Directory:** Contains store-level attributes including store number,
+  store name, city, state, country, timezone, latitude, and longitude.
+- **Measures:** Separate measure table created for KPI calculations and
+  analytical metrics.
+
+The model structure was designed based on the purpose and granularity of each
+dataset, while avoiding relationships where no valid common key was available.
